@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Todos</h1>
+    <p>Go to route /dashboard/add to add a new todo.</p>
+    <p>Go to route /dashboard/update to update a todo.</p>
+    <p>Go to route /dashboard/delete to delete a todo.</p>
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+
+    <h1>Todos</h1>
+    {% if todos %}
+        <ul>
+            {% for todo in todos %}
+                <li>{{ todo }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>
